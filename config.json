@@ -1,0 +1,8 @@
+{
+ "alert_rate": 0.02,
+ "threshold": 0.980160503252179,
+ "ml_rate": 0.013344730968324071,
+ "models": [
+  "iforest"
+ ]
+}
